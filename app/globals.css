@@ -8,8 +8,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-playfair: var(--font-playfair);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +22,141 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair), "Times New Roman", Georgia, serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Enhanced scrollbar styles */
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thumb-gray-400::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #9ca3af, #6b7280);
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.scrollbar-thumb-blue-400::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #60a5fa, #3b82f6);
+  border-radius: 8px;
+  border: 1px solid #dbeafe;
+}
+
+.scrollbar-thumb-red-400::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #f87171, #ef4444);
+  border-radius: 8px;
+  border: 1px solid #fee2e2;
+}
+
+.scrollbar-thumb-purple-400::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c084fc, #a855f7);
+  border-radius: 8px;
+  border: 1px solid #f3e8ff;
+}
+
+.scrollbar-thumb-indigo-400::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #818cf8, #6366f1);
+  border-radius: 8px;
+  border: 1px solid #e0e7ff;
+}
+
+.scrollbar-track-gray-200::-webkit-scrollbar-track {
+  background-color: #f8fafc;
+  border-radius: 8px;
+}
+
+.scrollbar-track-blue-100::-webkit-scrollbar-track {
+  background-color: #f0f9ff;
+  border-radius: 8px;
+}
+
+.scrollbar-track-red-100::-webkit-scrollbar-track {
+  background-color: #fef2f2;
+  border-radius: 8px;
+}
+
+.scrollbar-track-purple-100::-webkit-scrollbar-track {
+  background-color: #faf5ff;
+  border-radius: 8px;
+}
+
+.scrollbar-track-indigo-100::-webkit-scrollbar-track {
+  background-color: #f0f9ff;
+  border-radius: 8px;
+}
+
+/* Global scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+  border-radius: 8px;
+  margin: 2px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e2e8f0, #cbd5e1);
+  border-radius: 8px;
+  border: 1px solid #f1f5f9;
+  transition: all 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #cbd5e1, #94a3b8);
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+/* Typography improvements */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Smooth animations */
+* {
+  transition: color 0.2s ease, background-color 0.2s ease,
+    border-color 0.2s ease, text-decoration-color 0.2s ease, fill 0.2s ease,
+    stroke 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease,
+    transform 0.2s ease, filter 0.2s ease, backdrop-filter 0.2s ease;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for better presentation while keeping functionality */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
 }
